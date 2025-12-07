@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: smartCacheProxy
+  cache:
+    type: simple
+    cache-names: api-cache
+
+server:
+  port: 8080
+
+# Backend API we'll proxy to
+proxy:
+  backend:
+    base-url: https://jsonplaceholder.typicode.com
+
+logging:
+  level:
+    root: INFO
+    com.shubh.cacheproxy: DEBUG
